@@ -1,4 +1,7 @@
 ## Installation pour une utilisation offline
+L'application permet le téléchargement des packages : il est recommandé d'avoir une bonne connexion WIFI. Si ce n'est pas le cas, il est possible de transférer les données via USB (voir ci-dessous)
+
+## Installation pour une utilisation offline en transférant les données via USB
 Flore peut fonctionner en mode déconnecté : il suffit de télécharger au préalable toutes les données nécessaires. Pour avoir toutes les images et les pages Wikipedia, il faut posséder environ 250 Mo d'espace libre sur la mémoire (interne ou carte sd) de votre appareil.
 * Installer l'application avec Google Play. La faire tourner une fois (afficher l'écran d'accueil).
 * Puis brancher l'appareil en usb et repérer le répertoire "flore" à la racine que l'application a créé.
